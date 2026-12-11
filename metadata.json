@@ -1,0 +1,6 @@
+{
+  "name": "CinePocket",
+  "description": "Simulador interactivo móvil de lenguaje audiovisual y exposición fotográfica (ISO, apertura y velocidad de obturación) con lecciones, identificación visual y portafolio de evidencias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
